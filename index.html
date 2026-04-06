@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fat Kitten Donuts</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sky"></div>
+    <div class="hud">
+      <div class="brand">Fat Kitten Donuts</div>
+      <div class="stats">
+        <span>Поймано: <strong id="caughtCount">0</strong></span>
+        <span>Промахи: <strong id="missedCount">0</strong></span>
+      </div>
+      <div class="hint">Кликай мышкой и кидай пончики в рот сытом котёнку. Двигаешь курсор, выбираешь траекторию, и всё это зачем-то стало учебным проектом.</div>
+    </div>
+
+    <main class="playground" id="playground">
+      <div class="cursor-ring" id="cursorRing"></div>
+      <div class="cat" id="cat">
+        <div class="ear ear-left"></div>
+        <div class="ear ear-right"></div>
+        <div class="tail"></div>
+        <div class="body"></div>
+        <div class="belly"></div>
+        <div class="paw paw-left"></div>
+        <div class="paw paw-right"></div>
+        <div class="head">
+          <div class="eye eye-left"></div>
+          <div class="eye eye-right"></div>
+          <div class="blush blush-left"></div>
+          <div class="blush blush-right"></div>
+          <div class="nose"></div>
+          <div class="mouth-target" id="mouthTarget"></div>
+          <div class="whiskers whiskers-left"></div>
+          <div class="whiskers whiskers-right"></div>
+        </div>
+      </div>
+      <div class="message" id="message">Котёнок ждёт пончики</div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
